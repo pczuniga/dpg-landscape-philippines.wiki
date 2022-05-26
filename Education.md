@@ -6,10 +6,8 @@ The DepEd Open Educational Resources (OER) is an innovative pathway to connect t
 
 [[DepEd Open Educational Resources (OER)](https://sites.google.com/view/depedopeneducationalresources/home)](https://sites.google.com/view/depedopeneducationalresources/home)
 
-<aside>
 📌 Deped OER is currently being used by some schools nationally
 
-</aside>
 
 ### Deped Commons
 
@@ -19,29 +17,24 @@ One of the mechanisms the Department is working on to boost the distance learnin
 
 [https://commons.deped.gov.ph/](https://commons.deped.gov.ph/)
 
-<aside>
 📌 No further updates on the system is available
 
-</aside>
 
 ### Dasmarinas Moodle
 
 [[DepEd LMS: All courses](https://r4a-1.lms.deped.gov.ph/moodle/course/index.php?categoryid=6)](https://r4a-1.lms.deped.gov.ph/moodle/course/index.php?categoryid=6)
 
-<aside>
 📌 Only deployed in Dasmarinas
 
-</aside>
 
 ### Project Marayum
 
 Marayum is a dictionary making tool funded by the Department of Science and Technology that can be used as an online dictionary for Philippine indigenous languages.  Maraum was developed to allow interested language communities to create an online dictionary whose content would be owned by its member and peer reviewed by language experts. The featured entries and content is a community based effort done by people who speak and practice the language.
 
-![Screen Shot 2022-03-29 at 11.21.08 PM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/08ebf47c-c93a-432f-9dae-05bf16013f56/Screen_Shot_2022-03-29_at_11.21.08_PM.png)
+![image](https://user-images.githubusercontent.com/6096067/170495486-a1b64f47-7b36-408f-9ba2-0833345f3527.png)
 
-![Screen Shot 2022-03-29 at 11.21.23 PM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/97c75b07-de69-42b6-b6a7-6e4c8943338f/Screen_Shot_2022-03-29_at_11.21.23_PM.png)
+![image](https://user-images.githubusercontent.com/6096067/170496221-1bec5ad4-5195-4fe3-9173-403b4a7ffa7a.png)
 
-<aside>
+
 📌 Project Marayum is not yet deployed nationally.  This is a DOST funded project and commercialization is not yet completed.
 
-</aside>
