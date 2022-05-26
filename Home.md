@@ -5,8 +5,8 @@ This wiki contains the Landscape Analysis being done by the UNICEF Philippine Co
 ## About the Landscape Analysis
 
 ### [Digital Public Goods](https://github.com/pczuniga/dpg-landscape-philippines/wiki/Digital-Public-Goods) 
-### [Digital Public Goods Alliance] (https://github.com/pczuniga/dpg-landscape-philippines/wiki/Digital-Public-Good-Alliance) 
-### [UNICEF Philippines DPG Pathfinding Project] (https://github.com/pczuniga/dpg-landscape-philippines/wiki/UNICEF-Philippines-Pathfinding-Project) 
+### [Digital Public Goods Alliance](https://github.com/pczuniga/dpg-landscape-philippines/wiki/Digital-Public-Good-Alliance) 
+### [UNICEF Philippines DPG Pathfinding Project](https://github.com/pczuniga/dpg-landscape-philippines/wiki/UNICEF-Philippines-Pathfinding-Project) 
 
 ## Technologies
 ### [Health and Nutrition](https://github.com/pczuniga/dpg-landscape-philippines/wiki/Health-and-Nutrition) 
