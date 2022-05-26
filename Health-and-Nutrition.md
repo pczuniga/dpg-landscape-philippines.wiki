@@ -10,7 +10,7 @@ The *Feasibility Analysis for Syndromic Surveillance using Spatio – Temporal E
 
 At the backend of FASSSTER is a data warehouse where various information systems submit data to be processed and visualized by FASSSTER.  In order to ensure the efficiency and accuracy of the data being submitted a HAPI FHIR server was set up at the backend of FASSSTER, and it is the HAPI FHIR server that receives the data from the various information systems and it is the one that translates the same date to a format that FASSSTER can process.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8fa9f943-116b-4685-a7d3-d48548d80530/Untitled.png)
+![image](https://user-images.githubusercontent.com/6096067/170493369-6ac50a41-ed06-4fe8-b950-4f2f34a19619.png)
 
 *FASSSTER Dashboard*
 
@@ -18,14 +18,13 @@ HAPI FHIR is an open source implementation of the HL7 FHIR standard. It was deve
 
 [[HAPI FHIR - The Open Source FHIR API for Java](https://hapifhir.io/)](https://hapifhir.io/)
 
-![Screen Shot 2022-01-19 at 11.51.56 PM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3b30a36e-379c-4bd8-90de-b768db95cefb/Screen_Shot_2022-01-19_at_11.51.56_PM.png)
+![image](https://user-images.githubusercontent.com/6096067/170493461-cff69426-76ec-4c3f-92e3-1136793b556b.png)
 
 *Use of HAPI FHIR worldwide*
 
-<aside>
+
 📌 Currently, FASSSTER is deployed nationally with various the National Government using the tool for COVID-19 decision making.  FASSSTER has been donated to the National Government and is currently housed in DOH
 
-</aside>
 
 ### COVID KAYA
 
@@ -33,7 +32,7 @@ COVID Kaya was developed by the World Health Organization (WHO) to support the P
 
 [[COVIDKAYA](https://kaya.gocovid-19.org/covidkaya/#!/fragments/signin.html)](https://kaya.gocovid-19.org/covidkaya/#!/fragments/signin.html)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/cea61e53-5ad6-49e1-b3d2-3e76d2b1a2b0/Untitled.png)
+![image](https://user-images.githubusercontent.com/6096067/170493693-59bbac0e-258c-4625-8246-c088dc2ca0ac.png)
 
 [[COVID Kaya: A digital platform for COVID-19 information management in the Philippines](https://www.who.int/philippines/news/feature-stories/detail/covid-kaya-a-digital-platform-for-covid-19-information-management-in-the-philippines)](https://www.who.int/philippines/news/feature-stories/detail/covid-kaya-a-digital-platform-for-covid-19-information-management-in-the-philippines)
 
@@ -41,10 +40,7 @@ To quickly develop a system like COVID Kaya, the developers of the system used a
 
 [[Home - DHIS2](https://dhis2.org/)](https://dhis2.org/)
 
-<aside>
 📌 COVID Kaya is currently deployed to various LGUs nationwide. All COVID-19 related data is stored in COVID Kaya. DOH owns and maintain the system
-
-</aside>
 
 ### NCP DHIS2
 
@@ -56,10 +52,9 @@ At the same time,  a version of DHIS 2 is available in NCP’s git page.
 
 [[ec2dhis2docker/README.md at master · ncp-ph/ec2dhis2docker](https://github.com/ncp-ph/ec2dhis2docker/blob/master/README.md)](https://github.com/ncp-ph/ec2dhis2docker/blob/master/README.md)
 
-<aside>
+
 📌 The NCP DHIS2 instance is only a sandbox server for capacity building and is not deployed nationally.
 
-</aside>
 
 ### WHO Polio  Data Collection ODK
 
@@ -71,10 +66,9 @@ The WHO together with UNICEF supports the Philippine efforts in collecting polio
 
 To support the submission of reports, an ODK (Open Data Kit) tool was developed. ODK is an open source data collection tool that can be used to collect data in low resource settings (i.e. only mobile phones can be used, low internet settings). The ODK allows data to be collected even in far flung areas of the country.
 
-<aside>
+
 📌 The tool is already complete and is being used for Polio data collection.
 
-</aside>
 
 ### Wireless Access for Health
 
@@ -86,10 +80,8 @@ WAH follows a digital-private partnership framework. WAH is supported and funded
 
 WAH's Digital Health Platform is an award-winning open-source health management information system (HMIS) software developed specifically for local governments and community health facilities. It is validated by PhilHealth, endorsed by the Department of Health, and adheres to the Health and Primary Care Provider Network requirements of the Universal Health Care law.
 
-<aside>
 📌 The WAH Platform is privately owned and is already deployed in several locations nationwide.
 
-</aside>
 
 ### CHITS OpenMRS
 
@@ -99,19 +91,18 @@ The Community Health Information Tracking System (CHITS), as the first homegrown
 
 Nationally, CHITS is electronically connected to the Department of Health (DOH) and Philippine Health Insurance Corporation (PHIC) offices. This makes it easier for the DOH and related health institutions to receive and integrate reliable and up-to-date data from the local health facilities, which then helps improve the quality and timeliness of FHSIS reports and makes for better integration of data into various health programs. Through CHITS, the data from the communities is provided to DOH in a timely fashion and allows DOH to better monitor the implementation status of health programs and administrative performances of local offices. Aggregation of available health data according to required formats becomes uncomplicated. As for PHIC-related needs, CHITS was one of the earliest EMRs certified by PHIC and has been submitting claims to PHIC electronically as per directive since 2016.
 
-<aside>
+
 📌 The National Telehealth Center (UP Manila) owns and maintains the CHITS EMR. It is deployed nationally with LGUs supporting the funding for the EMR
 
-</aside>
 
 ### PGH EMR OpenMRS
 
 [https://sites.google.com/site/pghopenmrsmodules/](https://sites.google.com/site/pghopenmrsmodules/)
 
-<aside>
+
 📌 No update on the status
 
-</aside>
+
 
 ### KIRA Chatbot
 
@@ -132,23 +123,19 @@ Screenshot of KIRA on different platforms (website, Viber, Messenger) (
 *Source: Department of Health*
 
 )
+![image](https://user-images.githubusercontent.com/6096067/170494561-e53d61ff-5aeb-471e-806a-9c53e94001f1.png)
+![image](https://user-images.githubusercontent.com/6096067/170494593-65080116-9742-48be-983f-f5494758aabd.png)
+![image](https://user-images.githubusercontent.com/6096067/170494626-6a651232-21ac-4057-aeff-ba7bf0589313.png)
 
-[https://lh6.googleusercontent.com/7huGWp1i-XBBeD5wtUvJqY_-HJT0-Z1i5i6oaHZq7cqEF_bXCVpX80FUhx9PHIIRATXaXGUdtKFum-z6GSxDlEQJMdl7T_hjEr6KwSb-wzxOqOskbXDoRaqR8MtArVvs8PWCiig](https://lh6.googleusercontent.com/7huGWp1i-XBBeD5wtUvJqY_-HJT0-Z1i5i6oaHZq7cqEF_bXCVpX80FUhx9PHIIRATXaXGUdtKFum-z6GSxDlEQJMdl7T_hjEr6KwSb-wzxOqOskbXDoRaqR8MtArVvs8PWCiig)
 
-[https://lh3.googleusercontent.com/WZm8-kK6tDzJV4m4TuK3nz-GX-A1GSYsPgEPCND5gsy3QEj_SL27lcg1poh_qMs9HVnBlL7LadR3UhH3r9FyUh5qR9mYKU4loFMYXkRDMH7Pc4NyXPFVNd3v6hos9vQwm9_5rUw](https://lh3.googleusercontent.com/WZm8-kK6tDzJV4m4TuK3nz-GX-A1GSYsPgEPCND5gsy3QEj_SL27lcg1poh_qMs9HVnBlL7LadR3UhH3r9FyUh5qR9mYKU4loFMYXkRDMH7Pc4NyXPFVNd3v6hos9vQwm9_5rUw)
-
-[https://lh4.googleusercontent.com/IvbBokVcmdySBHuzaVcJUhkj4CXAFKLRI9MIKu_4vYM1HBfJPEDhELWdJNuWN8HD2yL1x8LxPH3PbhIQUErya70d09iUEWfmJjZtKJ5dGMX4LsMWLWW7A7MW3QYeFzalLvTHRXg](https://lh4.googleusercontent.com/IvbBokVcmdySBHuzaVcJUhkj4CXAFKLRI9MIKu_4vYM1HBfJPEDhELWdJNuWN8HD2yL1x8LxPH3PbhIQUErya70d09iUEWfmJjZtKJ5dGMX4LsMWLWW7A7MW3QYeFzalLvTHRXg)
 
 Apart from simple information dissemination, KIRA also provides a digital triage function where citizens can report their symptoms and receive advice on what actions need to be taken next. KIRA is able to process this information by asking self-assessment questions that would identify one’s health condition, mild or severe symptoms, date of onset of symptoms, existing vulnerabilities, and level of exposure to COVID. This then allows the program to categorize and tag users as either low risk, a probable case, a suspected mild case, or a suspected moderate to severe case. This assessment, however, is not designed or intended to take the place of a medical consultation or an actual COVID test.
 
-[https://lh3.googleusercontent.com/_oZy-v3jEwlMQfX8e6hFHEfNFe2gKboXDZge-5egdbMRMZD9kCjyr_PFx9Q90wxu51rARd--Em-9osrAB5vQUb4nZ_qqXihnz1pVzYNp3swDtJppBit2IR9US-pVF0W8wFhNAFM](https://lh3.googleusercontent.com/_oZy-v3jEwlMQfX8e6hFHEfNFe2gKboXDZge-5egdbMRMZD9kCjyr_PFx9Q90wxu51rARd--Em-9osrAB5vQUb4nZ_qqXihnz1pVzYNp3swDtJppBit2IR9US-pVF0W8wFhNAFM)
-
+![image](https://user-images.githubusercontent.com/6096067/170494674-b58e9b06-4aea-4d3d-8182-02a90f533684.png)
 Screenshot of KIRA Triage Results (*Source: Department of Health*)
 
-<aside>
 📌 The KIRA system is deployed nationally. The system is already deployed at DOH.
 
-</aside>
 
 ### OpenIMIS
 
@@ -164,10 +151,9 @@ As part of this initiative, AeHIN is leading the formation of an openIMIS Commun
 
 These insights are also expected to refine knowledge products on ICT solutions for social (health) protection at the global level.
 
-<aside>
+
 📌 The OpenIMIS instance in the Philippines is deployed for sandbox testing and capacity development only
 
-</aside>
 
 ### eHatid LHIE
 
@@ -179,10 +165,9 @@ The eHATID LGU technology, developed by the Ateneo de Manila University’s Inst
 
 Other than the Philippine Council for Health Research and Development, the eHATID LGU technology taps other DOST agencies like the Advanced Science and Technology Institute (ASTI)’s cloud and research service, COARE (Computing and Archiving Research Environment), for its database and the Technology Adoption and Promotion Institute (TAPI) for the EMR system’s distribution to LGUs through its Technology Innovation for Commercialization (TECHNiCOM) Program.
 
-<aside>
 📌 The eHatid LHIE is deployed in several LGUs nationally. A community of practice is being formed to support further development.
 
-</aside>
+
 
 ## Nutrition
 
@@ -192,10 +177,9 @@ PRISM Collect is a customized Open Data Kit Collect (ODK) Collect app that is us
 
 [https://prism.philrice.gov.ph/](https://prism.philrice.gov.ph/)
 
-<aside>
+
 📌 No update on the status
 
-</aside>
 
 ### IRRI Data Collection Commcare
 
@@ -219,7 +203,6 @@ CommCare is an app-based data collection tool that is currently used by CORIGAP 
 
 *CommCare Mobile* is a free Android-supported application for mobile workers who personally visit community/survey locations to gather data from the target respondents. It has integrated audio visual multimedia, enables the use of multiple languages, and allows for off-line data collection. In addition, data transmission is enabled once internet connectivity is available.
 
-<aside>
+
 📌 The CommCare system is used by IRRI for data collection.
 
-</aside>
